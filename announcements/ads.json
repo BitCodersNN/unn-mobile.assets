@@ -1,3 +1,35 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "telegram_channel_promo",
+      "enabled": true,
+      "badge": "TELEGRAM",
+      "animation": "default",
+      "title": "Наш Telegram-канал",
+      "text": "Подписывайтесь на Telegram-канал «Студенческий хаб для ННГУ [Неофициальный]» — там мы делимся новостями и обновлениями, собираем ваши идеи и предложения, а также помогаем, если возникли проблемы с приложением.",
+      "images": [],
+      "period": {
+        "start_at": null,
+        "end_at": null
+      },
+      "target": {
+        "user_type": "all",
+        "channel": "all"
+      },
+      "policy": {
+        "frequency": "once",
+        "interval_hours": null,
+        "max_shows": 1,
+        "stop_on_action": true,
+        "frequency_after_action": null,
+        "stop_on_dismiss": true
+      },
+      "action": {
+        "label": "Перейти в Telegram-канал",
+        "urls": {
+          "default": "https://t.me/unn_mobile"
+        }
+      }
+    }
+  ]
 }

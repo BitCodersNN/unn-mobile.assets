@@ -1,33 +1,35 @@
 {
   "items": [
     {
-      "id": "test_giveaway_2026_11",
+      "id": "afterlap_f1_giveaway_2026_11",
       "enabled": true,
       "badge": "РОЗЫГРЫШ",
-      "animation": "default",
-      "title": "Тестовый розыгрыш призов!",
-      "text": "Это тестовое объявление о конкурсе. Подписывайтесь на наш Telegram-канал и следите за новостями UNN Mobile.",
-      "images": [],
+      "animation": "f1_tow",
+      "title": "Розыгрыш брелока Ф1 от СТУД ХАБ × AFTERLAP!",
+      "text": "Совместно с AFTERLAP разыгрываем фирменный брелок в стиле Формулы-1 на выбор. Переходи в наш Telegram-канал, чтобы узнать условия и принять участие — итоги 15 декабря!",
+      "images": [
+        "images/afterlap_f1_giveaway.jpg"
+      ],
       "period": {
-        "start_at": "2026-11-22T00:00:00+03:00",
-        "end_at": "2026-12-31T23:59:59+03:00"
+        "start_at": null,
+        "end_at": "2026-12-15T15:15:00+03:00"
       },
       "target": {
-        "user_type": "all",
+        "user_type": "student",
         "channel": "all"
       },
       "policy": {
-        "frequency": "once_per_day",
-        "interval_hours": null,
+        "frequency": "interval_hours",
+        "interval_hours": 168,
         "max_shows": null,
         "stop_on_action": true,
         "frequency_after_action": null,
         "stop_on_dismiss": false
       },
       "action": {
-        "label": "Перейти в Telegram-канал",
+        "label": "Участвовать в розыгрыше",
         "urls": {
-          "default": "https://t.me/unn_mobile"
+          "default": "https://t.me/unn_mobile/71"
         }
       }
     }
