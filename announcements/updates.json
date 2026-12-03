@@ -1,3 +1,43 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "update_0_7_1_available",
+      "enabled": true,
+      "badge": "ОБНОВЛЕНИЕ",
+      "animation": "default",
+      "title": "Доступно обновление 0.7.1!",
+      "text": "<b>📅 Расписание и виджеты</b><ul><li>Виджеты теперь показывают пары не только на сегодня, но и на завтра!</li><li>Исправили ложную ошибку «Нет соединения», которая возникала при поиске в расписании.</li></ul><b>🎨 Кастомизация</b><ul><li>В редакторе собственной палитры теперь можно вручную вводить HEX-код цвета.</li></ul><b>📱 Интерфейс и жесты</b><ul><li>Исправлена работа жеста «Назад» в открытых меню и всплывающих окнах.</li></ul>",
+      "images": [],
+      "period": {
+        "start_at": null,
+        "end_at": null
+      },
+      "target": {
+        "user_type": "all",
+        "channel": "all",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "max_version": "0.7.0"
+      },
+      "policy": {
+        "frequency": "once",
+        "interval_hours": null,
+        "max_shows": 1,
+        "stop_on_action": true,
+        "frequency_after_action": null,
+        "stop_on_dismiss": true
+      },
+      "action": {
+        "label": "Обновить",
+        "urls": {
+          "ios": "https://github.com/BitCodersNN/unn-mobile/releases/latest",
+          "regular": "https://github.com/BitCodersNN/unn-mobile/releases/latest",
+          "rustore": "https://www.rustore.ru/catalog/app/ru.unn.unn_mobile",
+          "googlePlay": "https://play.google.com/store/apps/details?id=ru.bitcodersnn.unnstudenthub"
+        }
+      }
+    }
+  ]
 }
